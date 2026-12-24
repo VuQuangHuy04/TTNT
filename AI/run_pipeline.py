@@ -24,7 +24,7 @@ def parse_args():
         "--split-ratio",
         type=float,
         default=0.8,
-        help="Tỷ lệ phân chia tập Train theo mốc thời gian (0.8 = 80% train, 20% test)",
+        help="Tỷ lệ phân chia tập Train theo mốc thời gian (0.8 = 80%% train, 20%% test)",
     )
     parser.add_argument(
         "--min-user-interactions",
