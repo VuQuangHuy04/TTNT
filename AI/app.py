@@ -1488,7 +1488,6 @@ HTML_PAGE = """<!DOCTYPE html>
                             <div style="font-size:10.5px; color:var(--text-muted);">${tags.join(' · ') || 'SP #' + item.item_id}</div>
                         </div>
                     </div>
-                    <span class="badge badge-blue">Score: ${item.score}</span>
                 </div>`;
             });
             box.scrollTop = 0;
